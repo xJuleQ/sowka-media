@@ -295,6 +295,49 @@
       "alts": null,
       "stagedAt": "2026-11-28T08:41:40.086Z",
       "story": "skąpy"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "carousel",
+      "collection": "anglicyzm",
+      "words": [
+        "tło",
+        "narada",
+        "ustawienia"
+      ],
+      "n": 0,
+      "questionSeed": null,
+      "files": [
+        "2026-12-03/01.jpg",
+        "2026-12-03/02.jpg",
+        "2026-12-03/03.jpg",
+        "2026-12-03/04.jpg",
+        "2026-12-03/05.jpg",
+        "2026-12-03/06.jpg",
+        "2026-12-03/07.jpg",
+        "2026-12-03/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Background, briefing, settings. Jak to powiedzieć po polsku? 📚\n\nPrzesuń karuzelę i zanim zobaczysz odpowiedź, spróbuj zgadnąć. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci polskiego słowa.\n\nZamiast „background” możesz powiedzieć: tło.\nZamiast „briefing” możesz powiedzieć: narada.\nZamiast „settings” możesz powiedzieć: ustawienia.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #anglicyzmy #slownictwo #polskislowa"
+        },
+        "tiktok": {
+          "text": "Background, briefing, settings. Jak to powiedzieć po polsku? 📚 Przesuń i sprawdź.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #anglicyzmy #nauka",
+          "title": "Background, briefing, settings. Jak to po polsku?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie wie, jak powiedzieć to po polsku. A Ty?",
+        "Jak powiedzieć po polsku: background?",
+        "Słowo tło, zamiast: background",
+        "Jak powiedzieć po polsku: briefing?",
+        "Słowo narada, zamiast: briefing",
+        "Jak powiedzieć po polsku: settings?",
+        "Słowo ustawienia, zamiast: settings",
+        "Więcej słów czeka w Sówce. Pobierz w Google Play."
+      ],
+      "stagedAt": "2026-11-29T08:41:10.592Z",
+      "story": "refleksja"
     }
   ],
   "rejected": []
