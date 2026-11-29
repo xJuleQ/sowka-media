@@ -269,32 +269,38 @@
       "type": "video",
       "collection": "anglicyzm",
       "words": [
-        "spostrzeżenie",
+        "przypomnienie",
         "odnośnik",
-        "na wynos",
-        "granice",
-        "wydarzenie"
+        "roślinny"
       ],
       "n": 0,
-      "questionSeed": 253787411,
+      "questionSeed": 265046,
       "files": [
         "2026-12-01/quiz.mp4"
       ],
       "captions": {
         "instagram": {
-          "text": "Insight, link, take away, boundaries, event. Jak to powiesz po polsku? 🤔\n\nPięć angielskich słów, po 3 sekundy na polski odpowiednik. Ile uda Ci się trafić? Napisz w komentarzu. ✅\n\nZamiast „insight” możesz powiedzieć: spostrzeżenie.\nZamiast „link” możesz powiedzieć: odnośnik.\nZamiast „take away” możesz powiedzieć: na wynos.\nZamiast „boundaries” możesz powiedzieć: granice.\nZamiast „event” możesz powiedzieć: wydarzenie.\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #nauka"
+          "text": "Follow-up, link, plant-based. Jak to powiesz po polsku? 🤔\n\nTrzy angielskie słowa, po 3 sekundy na polski odpowiednik. Podziel się wynikiem w komentarzach. ✅\n\nZamiast „follow-up” możesz powiedzieć: przypomnienie.\nZamiast „link” możesz powiedzieć: odnośnik.\nZamiast „plant-based” możesz powiedzieć: roślinny.\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #nauka"
         },
         "tiktok": {
-          "text": "Pięć angielskich słów, 3 sekundy na każde. Jak powiesz je po polsku? 🤔 Wynik wpisz w komentarzu.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy"
+          "text": "Trzy angielskie słowa, 3 sekundy na każde. Jak powiesz je po polsku? 🤔 Podziel się wynikiem w komentarzach.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy"
         },
         "youtube": {
           "title": "Jak to powiedzieć po polsku? Quiz #shorts #anglicyzmy #jezykpolski",
-          "text": "Pięć angielskich słów, po 3 sekundy na polski odpowiednik. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\nW quizie: insight, link, take away, boundaries, event.\n\nZamiast „insight” możesz powiedzieć: spostrzeżenie.\nZamiast „link” możesz powiedzieć: odnośnik.\nZamiast „take away” możesz powiedzieć: na wynos.\nZamiast „boundaries” możesz powiedzieć: granice.\nZamiast „event” możesz powiedzieć: wydarzenie.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy"
+          "text": "Trzy angielskie słowa, po 3 sekundy na polski odpowiednik. Podziel się wynikiem w komentarzach. ✅\n\nW quizie: follow-up, link, plant-based.\n\nZamiast „follow-up” możesz powiedzieć: przypomnienie.\nZamiast „link” możesz powiedzieć: odnośnik.\nZamiast „plant-based” możesz powiedzieć: roślinny.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy"
         }
       },
       "alts": null,
-      "stagedAt": "2026-11-28T08:41:40.086Z",
-      "story": "skąpy"
+      "music": {
+        "bpm": 81,
+        "key": "Eb",
+        "progression": "Fmaj9 Em7 Dm9 Cmaj7",
+        "voice": "pluck",
+        "melody": true,
+        "seed": 3172915599
+      },
+      "stagedAt": "2026-11-29T13:33:25.703Z",
+      "story": "dobroduszny"
     },
     {
       "date": "2026-12-03",
