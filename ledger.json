@@ -389,6 +389,51 @@
       "theme": "christmas",
       "stagedAt": "2026-11-30T15:36:56.477Z",
       "story": "frykasy"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "pantagrueliczny",
+        "krotochwilny",
+        "tohuwabohu"
+      ],
+      "n": 4,
+      "questionSeed": null,
+      "files": [
+        "2026-12-05/01.jpg",
+        "2026-12-05/02.jpg",
+        "2026-12-05/03.jpg",
+        "2026-12-05/04.jpg",
+        "2026-12-05/05.jpg",
+        "2026-12-05/06.jpg",
+        "2026-12-05/07.jpg",
+        "2026-12-05/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Trzy słowa na dziś: pantagrueliczny, krotochwilny, tohuwabohu. Które z nich znasz? 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 19 dni.\n\nKażde słowo ma osobny slajd ze znaczeniem i przykładem. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci trafnego słowa.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy słowa: pantagrueliczny, krotochwilny, tohuwabohu. Które z nich znasz? 📚 Przesuń, żeby sprawdzić.\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 19 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka #swieta",
+          "title": "Pantagrueliczny, krotochwilny, tohuwabohu. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: pantagrueliczny",
+        "Słowo pantagrueliczny, prościej: obfity",
+        "Słowo: krotochwilny",
+        "Słowo krotochwilny, prościej: zabawny",
+        "Słowo: tohuwabohu",
+        "Słowo tohuwabohu, prościej: chaos",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-01T08:41:44.568Z",
+      "story": "wyrozumiały"
     }
   ],
   "rejected": []
