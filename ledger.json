@@ -434,7 +434,53 @@
       "theme": "christmas",
       "stagedAt": "2026-12-01T08:41:44.568Z",
       "story": "wyrozumiały"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "rozentuzjazmowany",
+        "rozrzewnienie",
+        "szczodry"
+      ],
+      "n": 4,
+      "questionSeed": 262319,
+      "files": [
+        "2026-12-06/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Rozentuzjazmowany, rozrzewnienie, a co oznacza szczodry? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 18 dni.\n\nKażde słowo ma 3 sekundy na odpowiedź. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Krótki quiz: po 3 sekundy na odpowiedź. Ile uda Ci się trafić? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 18 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Quiz po polsku: ile z tych słów znasz? #shorts #jezykpolski #quizjezykowy #swieta",
+          "text": "Krótki quiz: po 3 sekundy na odpowiedź. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 18 dni.\n\nW quizie: rozentuzjazmowany, rozrzewnienie, szczodry.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 79,
+        "key": "Eb",
+        "progression": "Fmaj7 G6 Em7 Am7",
+        "voice": "piano",
+        "melody": true,
+        "seed": 3122582742,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-02T08:44:24.795Z",
+      "story": "gustowny"
     }
   ],
-  "rejected": []
+  "rejected": [
+    {
+      "word": "rozgardiasz",
+      "date": "2026-12-06",
+      "why": "Video layout problems: rozgardiasz: option too wide: pięćdziesięciogroszówka"
+    }
+  ]
 }
