@@ -474,6 +474,51 @@
       "theme": "christmas",
       "stagedAt": "2026-12-02T08:44:24.795Z",
       "story": "gustowny"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "euforia",
+        "tkliwość",
+        "podniosły"
+      ],
+      "n": 5,
+      "questionSeed": null,
+      "files": [
+        "2026-12-07/01.jpg",
+        "2026-12-07/02.jpg",
+        "2026-12-07/03.jpg",
+        "2026-12-07/04.jpg",
+        "2026-12-07/05.jpg",
+        "2026-12-07/06.jpg",
+        "2026-12-07/07.jpg",
+        "2026-12-07/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Euforia, tkliwość, podniosły. Spróbuj zgadnąć znaczenia, zanim przesuniesz dalej. 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 17 dni.\n\nPrzesuń i sprawdź, czy trafnie zgadujesz znaczenia. Zapisz post, jeśli chcesz wrócić do tych słów później.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Euforia, tkliwość, podniosły. Spróbuj zgadnąć, zanim przesuniesz dalej. 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 17 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka #swieta",
+          "title": "Euforia, tkliwość, podniosły. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: euforia",
+        "Słowo euforia, prościej: wielka radość",
+        "Słowo: tkliwość",
+        "Słowo tkliwość, prościej: czułość",
+        "Słowo: podniosły",
+        "Słowo podniosły, prościej: uroczysty",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-04T08:40:38.555Z",
+      "story": "wiktuały"
     }
   ],
   "rejected": [
