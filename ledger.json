@@ -519,6 +519,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-04T08:40:38.555Z",
       "story": "wiktuały"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "video",
+      "collection": "anglicyzm",
+      "words": [
+        "kamień milowy",
+        "wypalenie zawodowe",
+        "sos sałatkowy"
+      ],
+      "n": 1,
+      "questionSeed": 265173,
+      "files": [
+        "2026-12-08/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Krótki quiz: milestone, burnout, dressing. Znasz polskie odpowiedniki? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 16 dni.\n\nKażde słowo ma 3 sekundy na odpowiedź. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\nZamiast „milestone” możesz powiedzieć: kamień milowy.\nZamiast „burnout” możesz powiedzieć: wypalenie zawodowe.\nZamiast „dressing” możesz powiedzieć: sos sałatkowy.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Krótki quiz: znasz polskie odpowiedniki? Po 3 sekundy na odpowiedź. 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 16 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Angielskie słowa po polsku: ile znasz? #shorts #anglicyzmy #jezykpolski #swieta",
+          "text": "Krótki quiz: po 3 sekundy na odpowiedź. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 16 dni.\n\nW quizie: milestone, burnout, dressing.\n\nZamiast „milestone” możesz powiedzieć: kamień milowy.\nZamiast „burnout” możesz powiedzieć: wypalenie zawodowe.\nZamiast „dressing” możesz powiedzieć: sos sałatkowy.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 76,
+        "key": "Eb",
+        "progression": "Cmaj7 Am7 Fmaj7 G6",
+        "voice": "pad",
+        "melody": true,
+        "seed": 3290358932,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-05T08:43:58.050Z",
+      "story": "rozanielenie"
     }
   ],
   "rejected": [
