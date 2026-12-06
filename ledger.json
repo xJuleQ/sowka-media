@@ -559,6 +559,51 @@
       "theme": "christmas",
       "stagedAt": "2026-12-05T08:43:58.050Z",
       "story": "rozanielenie"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "carousel",
+      "collection": "anglicyzm",
+      "words": [
+        "cennik",
+        "powtórzenie",
+        "sztuczne paznokcie"
+      ],
+      "n": 1,
+      "questionSeed": null,
+      "files": [
+        "2026-12-10/01.jpg",
+        "2026-12-10/02.jpg",
+        "2026-12-10/03.jpg",
+        "2026-12-10/04.jpg",
+        "2026-12-10/05.jpg",
+        "2026-12-10/06.jpg",
+        "2026-12-10/07.jpg",
+        "2026-12-10/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Trzy angielskie słowa na dziś: pricing, rep, tipsy. Znasz polskie odpowiedniki? 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 14 dni.\n\nKażde słowo ma osobny slajd z polskim odpowiednikiem, znaczeniem i przykładem. Zapisz post, żeby do niego wrócić.\n\nZamiast „pricing” możesz powiedzieć: cennik.\nZamiast „rep” możesz powiedzieć: powtórzenie.\nZamiast „tipsy” możesz powiedzieć: sztuczne paznokcie.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #anglicyzmy #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy angielskie słowa: pricing, rep, tipsy. Znasz polskie odpowiedniki? 📚 Przesuń, żeby sprawdzić.\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 14 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #anglicyzmy #nauka #swieta",
+          "title": "Pricing, rep, tipsy. Jak to po polsku?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie wie, jak powiedzieć to po polsku. A Ty?",
+        "Jak powiedzieć po polsku: pricing?",
+        "Słowo cennik, zamiast: pricing",
+        "Jak powiedzieć po polsku: rep?",
+        "Słowo powtórzenie, zamiast: rep",
+        "Jak powiedzieć po polsku: tipsy?",
+        "Słowo sztuczne paznokcie, zamiast: tipsy",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-06T08:40:55.086Z",
+      "story": "lukullusowy"
     }
   ],
   "rejected": [
