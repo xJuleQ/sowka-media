@@ -604,6 +604,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-06T08:40:55.086Z",
       "story": "lukullusowy"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "ujmujący",
+        "wylewny",
+        "brzdąc"
+      ],
+      "n": 5,
+      "questionSeed": 263275,
+      "files": [
+        "2026-12-11/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Ujmujący, wylewny, brzdąc. Ile z tych słów znasz? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 13 dni.\n\nTrzy pytania, po 3 sekundy na każde. Podziel się wynikiem w komentarzach. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy słowa i po 3 sekundy na każde. Wynik napisz w komentarzu. 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 13 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Trzy polskie słowa. Ile znasz? #shorts #jezykpolski #quizjezykowy #swieta",
+          "text": "Trzy słowa, po 3 sekundy na każde. Wynik możesz wpisać w komentarzu. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 13 dni.\n\nW quizie: ujmujący, wylewny, brzdąc.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 76,
+        "key": "Eb",
+        "progression": "Fmaj7 G6 Em7 Am7",
+        "voice": "pad",
+        "melody": true,
+        "seed": 3240173170,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-07T08:44:52.326Z",
+      "story": "uniesienie"
     }
   ],
   "rejected": [
