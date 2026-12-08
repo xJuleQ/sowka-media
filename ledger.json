@@ -644,6 +644,51 @@
       "theme": "christmas",
       "stagedAt": "2026-12-07T08:44:52.326Z",
       "story": "uniesienie"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "sielanka",
+        "aksjomat",
+        "sangwinik"
+      ],
+      "n": 6,
+      "questionSeed": null,
+      "files": [
+        "2026-12-12/01.jpg",
+        "2026-12-12/02.jpg",
+        "2026-12-12/03.jpg",
+        "2026-12-12/04.jpg",
+        "2026-12-12/05.jpg",
+        "2026-12-12/06.jpg",
+        "2026-12-12/07.jpg",
+        "2026-12-12/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Sielanka, aksjomat, sangwinik. Które z tych słów znasz? 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 12 dni.\n\nPrzesuń karuzelę i zanim zobaczysz znaczenie, spróbuj zgadnąć. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci trafnego słowa.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Sielanka, aksjomat, sangwinik. Które znasz? 📚 Przesuń i sprawdź znaczenie.\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 12 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka #swieta",
+          "title": "Sielanka, aksjomat, sangwinik. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: sielanka",
+        "Słowo sielanka, prościej: beztroski spokój",
+        "Słowo: aksjomat",
+        "Słowo aksjomat, prościej: niepodważalna zasada",
+        "Słowo: sangwinik",
+        "Słowo sangwinik, prościej: pogodny",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-08T08:40:44.221Z",
+      "story": "archaiczny"
     }
   ],
   "rejected": [
