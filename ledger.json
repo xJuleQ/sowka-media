@@ -689,6 +689,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-08T08:40:44.221Z",
       "story": "archaiczny"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "afektacja",
+        "aczkolwiek",
+        "reprezentatywny"
+      ],
+      "n": 6,
+      "questionSeed": 262130,
+      "files": [
+        "2026-12-13/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Krótki quiz: afektacja, aczkolwiek, reprezentatywny. Ile uda Ci się trafić? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 11 dni.\n\nTrzy słowa, po 3 sekundy na odpowiedź. Podziel się wynikiem w komentarzach. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy słowa, 3 sekundy na każde. Ile znasz? 🤔 Podziel się wynikiem w komentarzach.\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 11 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Znasz te słowa? Quiz po polsku #shorts #jezykpolski #quizjezykowy #swieta",
+          "text": "Trzy słowa, po 3 sekundy na odpowiedź. Podziel się wynikiem w komentarzach. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 11 dni.\n\nW quizie: afektacja, aczkolwiek, reprezentatywny.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 74,
+        "key": "Ab",
+        "progression": "Cmaj7 Am7 Fmaj7 G6",
+        "voice": "pad",
+        "melody": true,
+        "seed": 3206617932,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-09T08:43:34.340Z",
+      "story": "miraż"
     }
   ],
   "rejected": [
