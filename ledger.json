@@ -729,6 +729,51 @@
       "theme": "christmas",
       "stagedAt": "2026-12-09T08:43:34.340Z",
       "story": "miraż"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "mniemanie",
+        "adwersarz",
+        "klarowny"
+      ],
+      "n": 7,
+      "questionSeed": null,
+      "files": [
+        "2026-12-14/01.jpg",
+        "2026-12-14/02.jpg",
+        "2026-12-14/03.jpg",
+        "2026-12-14/04.jpg",
+        "2026-12-14/05.jpg",
+        "2026-12-14/06.jpg",
+        "2026-12-14/07.jpg",
+        "2026-12-14/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Trzy słowa na dziś: mniemanie, adwersarz, klarowny. Które z nich znasz? 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 10 dni.\n\nKażde słowo ma osobny slajd ze znaczeniem i przykładem. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci trafnego słowa.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy słowa: mniemanie, adwersarz, klarowny. Które z nich znasz? 📚 Przesuń, żeby sprawdzić.\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 10 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka #swieta",
+          "title": "Mniemanie, adwersarz, klarowny. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: mniemanie",
+        "Słowo mniemanie, prościej: opinia",
+        "Słowo: adwersarz",
+        "Słowo adwersarz, prościej: przeciwnik",
+        "Słowo: klarowny",
+        "Słowo klarowny, prościej: jasny",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-11T08:40:47.255Z",
+      "story": "wszędobylski"
     }
   ],
   "rejected": [
