@@ -774,6 +774,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-11T08:40:47.255Z",
       "story": "wszędobylski"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "video",
+      "collection": "anglicyzm",
+      "words": [
+        "dorosłość",
+        "wdrożyć",
+        "szturchnąć"
+      ],
+      "n": 2,
+      "questionSeed": 266096,
+      "files": [
+        "2026-12-15/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Zamiast adulting, implementować czy pingnąć / ping można to powiedzieć po polsku. Ile odpowiedników znasz? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 9 dni.\n\nTrzy pytania, po 3 sekundy na każde. Podziel się wynikiem w komentarzach. ✅\n\nZamiast „adulting” możesz powiedzieć: dorosłość.\nZamiast „implementować” możesz powiedzieć: wdrożyć.\nZamiast „pingnąć / ping” możesz powiedzieć: szturchnąć.\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Angielskie słowo, cztery polskie odpowiedzi i 3 sekundy. Ile uda Ci się trafić? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 9 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Powiesz to po polsku? Krótki quiz #shorts #anglicyzmy #jezykpolski #swieta",
+          "text": "Trzy słowa, po 3 sekundy na każde. Wynik możesz wpisać w komentarzu. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 9 dni.\n\nW quizie: adulting, implementować, pingnąć / ping.\n\nZamiast „adulting” możesz powiedzieć: dorosłość.\nZamiast „implementować” możesz powiedzieć: wdrożyć.\nZamiast „pingnąć / ping” możesz powiedzieć: szturchnąć.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 73,
+        "key": "Ab",
+        "progression": "Cmaj7 Am7 Fmaj7 G6",
+        "voice": "piano",
+        "melody": true,
+        "seed": 3173062694,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-12T08:44:43.164Z",
+      "story": "dosadny"
     }
   ],
   "rejected": [
