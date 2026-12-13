@@ -814,6 +814,51 @@
       "theme": "christmas",
       "stagedAt": "2026-12-12T08:44:43.164Z",
       "story": "dosadny"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "carousel",
+      "collection": "anglicyzm",
+      "words": [
+        "marka osobista",
+        "średniak",
+        "bluza z kapturem"
+      ],
+      "n": 2,
+      "questionSeed": null,
+      "files": [
+        "2026-12-17/01.jpg",
+        "2026-12-17/02.jpg",
+        "2026-12-17/03.jpg",
+        "2026-12-17/04.jpg",
+        "2026-12-17/05.jpg",
+        "2026-12-17/06.jpg",
+        "2026-12-17/07.jpg",
+        "2026-12-17/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Personal branding, mid, hoodie. Spróbuj znaleźć polskie słowo, zanim przesuniesz dalej. 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 7 dni.\n\nPrzesuń i sprawdź, czy znasz polskie odpowiedniki. Zapisz post, jeśli chcesz wrócić do tych słów później.\n\nZamiast „personal branding” możesz powiedzieć: marka osobista.\nZamiast „mid” możesz powiedzieć: średniak.\nZamiast „hoodie” możesz powiedzieć: bluza z kapturem.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #anglicyzmy #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Personal branding, mid, hoodie. Spróbuj znaleźć polskie słowo, zanim przesuniesz dalej. 📚\n\n🎄 Świąteczne słówka od Sówki. Do Wigilii: 7 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #anglicyzmy #nauka #swieta",
+          "title": "Personal branding, mid, hoodie. Jak to po polsku?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie wie, jak powiedzieć to po polsku. A Ty?",
+        "Jak powiedzieć po polsku: personal branding?",
+        "Słowo marka osobista, zamiast: personal branding",
+        "Jak powiedzieć po polsku: mid?",
+        "Słowo średniak, zamiast: mid",
+        "Jak powiedzieć po polsku: hoodie?",
+        "Słowo bluza z kapturem, zamiast: hoodie",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-13T08:40:35.111Z",
+      "story": "antagonizm"
     }
   ],
   "rejected": [
