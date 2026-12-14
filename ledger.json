@@ -859,6 +859,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-13T08:40:35.111Z",
       "story": "antagonizm"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "zgrzybiały",
+        "nagminny",
+        "epistemologia"
+      ],
+      "n": 7,
+      "questionSeed": 262227,
+      "files": [
+        "2026-12-18/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Trzy słowa: zgrzybiały, nagminny, epistemologia. Wiesz, co znaczą? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 6 dni.\n\nKażde słowo ma 3 sekundy na odpowiedź. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Krótki quiz: po 3 sekundy na odpowiedź. Ile uda Ci się trafić? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 6 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Quiz po polsku: ile z tych słów znasz? #shorts #jezykpolski #quizjezykowy #swieta",
+          "text": "Krótki quiz: po 3 sekundy na odpowiedź. Napisz w komentarzu, ile udało Ci się trafić. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 6 dni.\n\nW quizie: zgrzybiały, nagminny, epistemologia.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 73,
+        "key": "Eb",
+        "progression": "Cmaj9 Fmaj7 Dm9 G9",
+        "voice": "piano",
+        "melody": true,
+        "seed": 3391171741,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-14T08:44:59.586Z",
+      "story": "apogeum"
     }
   ],
   "rejected": [
