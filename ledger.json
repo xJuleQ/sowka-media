@@ -944,6 +944,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-15T08:40:17.687Z",
       "story": "utylitarny"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "obłudny",
+        "jaskrawy",
+        "wzdragać się"
+      ],
+      "n": 8,
+      "questionSeed": 262345,
+      "files": [
+        "2026-12-20/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Obłudny, jaskrawy, a co oznacza wzdragać się? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 4 dni.\n\nTrzy pytania, po 3 sekundy na każde. Podziel się wynikiem w komentarzach. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy słowa i po 3 sekundy na każde. Wynik napisz w komentarzu. 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 4 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Trzy polskie słowa. Ile znasz? #shorts #jezykpolski #quizjezykowy #swieta",
+          "text": "Trzy słowa, po 3 sekundy na każde. Wynik możesz wpisać w komentarzu. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 4 dni.\n\nW quizie: obłudny, jaskrawy, wzdragać się.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 72,
+        "key": "C",
+        "progression": "Fmaj7 G6 Em7 Am7",
+        "voice": "piano",
+        "melody": true,
+        "seed": 1210331534,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-16T08:43:51.274Z",
+      "story": "schyłek"
     }
   ],
   "rejected": [
