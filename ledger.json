@@ -1029,6 +1029,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-18T08:40:56.505Z",
       "story": "błahy"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "video",
+      "collection": "anglicyzm",
+      "words": [
+        "problem",
+        "koktajl mleczny",
+        "siłownia"
+      ],
+      "n": 3,
+      "questionSeed": 262162,
+      "files": [
+        "2026-12-22/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Issue, milkshake, gym. Jak to powiesz po polsku? 🤔\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 2 dni.\n\nTrzy angielskie słowa, po 3 sekundy na polski odpowiednik. Podziel się wynikiem w komentarzach. ✅\n\nZamiast „issue” możesz powiedzieć: problem.\nZamiast „milkshake” możesz powiedzieć: koktajl mleczny.\nZamiast „gym” możesz powiedzieć: siłownia.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy angielskie słowa, 3 sekundy na każde. Jak powiesz je po polsku? 🤔 Podziel się wynikiem w komentarzach.\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 2 dni.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Jak to powiedzieć po polsku? Quiz #shorts #anglicyzmy #jezykpolski #swieta",
+          "text": "Trzy angielskie słowa, po 3 sekundy na polski odpowiednik. Podziel się wynikiem w komentarzach. ✅\n\n🎄 Świąteczny quiz Sówki. Do Wigilii: 2 dni.\n\nW quizie: issue, milkshake, gym.\n\nZamiast „issue” możesz powiedzieć: problem.\nZamiast „milkshake” możesz powiedzieć: koktajl mleczny.\nZamiast „gym” możesz powiedzieć: siłownia.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #anglicyzmy #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 77,
+        "key": "Ab",
+        "progression": "Cmaj9 Fmaj7 Dm9 G9",
+        "voice": "pad",
+        "melody": true,
+        "seed": 1176776296,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-19T08:44:17.332Z",
+      "story": "monolog"
     }
   ],
   "rejected": [
