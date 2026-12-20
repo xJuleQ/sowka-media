@@ -1069,6 +1069,51 @@
       "theme": "christmas",
       "stagedAt": "2026-12-19T08:44:17.332Z",
       "story": "monolog"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "carousel",
+      "collection": "anglicyzm",
+      "words": [
+        "nieudacznik",
+        "wątek",
+        "ciche wyciszenie"
+      ],
+      "n": 3,
+      "questionSeed": null,
+      "files": [
+        "2026-12-24/01.jpg",
+        "2026-12-24/02.jpg",
+        "2026-12-24/03.jpg",
+        "2026-12-24/04.jpg",
+        "2026-12-24/05.jpg",
+        "2026-12-24/06.jpg",
+        "2026-12-24/07.jpg",
+        "2026-12-24/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Loser / luzer, thread, shadowban. Jak to powiedzieć po polsku? 📚\n\n🎄 Świąteczne słówka od Sówki. Dziś Wigilia!\n\nPrzesuń karuzelę i zanim zobaczysz odpowiedź, spróbuj zgadnąć. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci polskiego słowa.\n\nZamiast „loser / luzer” możesz powiedzieć: nieudacznik.\nZamiast „thread” możesz powiedzieć: wątek.\nZamiast „shadowban” możesz powiedzieć: ciche wyciszenie.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #anglicyzmy #slownictwo #polskislowa #swieta"
+        },
+        "tiktok": {
+          "text": "Loser / luzer, thread, shadowban. Jak to powiedzieć po polsku? 📚 Przesuń i sprawdź.\n\n🎄 Świąteczne słówka od Sówki. Dziś Wigilia!\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #anglicyzmy #nauka #swieta",
+          "title": "Loser / luzer, thread, shadowban. Jak to po polsku?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie wie, jak powiedzieć to po polsku. A Ty?",
+        "Jak powiedzieć po polsku: loser / luzer?",
+        "Słowo nieudacznik, zamiast: loser / luzer",
+        "Jak powiedzieć po polsku: thread?",
+        "Słowo wątek, zamiast: thread",
+        "Jak powiedzieć po polsku: shadowban?",
+        "Słowo ciche wyciszenie, zamiast: shadowban",
+        "Sówka pod choinkę: więcej słów czeka w aplikacji. Pobierz w Google Play."
+      ],
+      "music": null,
+      "theme": "christmas",
+      "stagedAt": "2026-12-20T08:41:14.096Z",
+      "story": "protekcjonalny"
     }
   ],
   "rejected": [
