@@ -1114,6 +1114,46 @@
       "theme": "christmas",
       "stagedAt": "2026-12-20T08:41:14.096Z",
       "story": "protekcjonalny"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "dyferencjacja",
+        "dziarski",
+        "hermetyczny"
+      ],
+      "n": 9,
+      "questionSeed": 262159,
+      "files": [
+        "2026-12-25/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Dyferencjacja, dziarski, hermetyczny. Ile z tych słów znasz? 🤔\n\n🎄 Świąteczny quiz Sówki. Wesołych Świąt!\n\nTrzy słowa, po 3 sekundy na odpowiedź. Podziel się wynikiem w komentarzach. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka #swieta"
+        },
+        "tiktok": {
+          "text": "Trzy słowa, 3 sekundy na każde. Ile znasz? 🤔 Podziel się wynikiem w komentarzach.\n\n🎄 Świąteczny quiz Sówki. Wesołych Świąt!\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        },
+        "youtube": {
+          "title": "🎄 Znasz te słowa? Quiz po polsku #shorts #jezykpolski #quizjezykowy #swieta",
+          "text": "Trzy słowa, po 3 sekundy na odpowiedź. Podziel się wynikiem w komentarzach. ✅\n\n🎄 Świąteczny quiz Sówki. Wesołych Świąt!\n\nW quizie: dyferencjacja, dziarski, hermetyczny.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka #swieta"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 80,
+        "key": "Ab",
+        "progression": "Cmaj7 Am7 Fmaj7 G6",
+        "voice": "pad",
+        "melody": true,
+        "seed": 1294219629,
+        "festive": true
+      },
+      "theme": "christmas",
+      "stagedAt": "2026-12-21T08:44:40.017Z",
+      "story": "demagogia"
     }
   ],
   "rejected": [
