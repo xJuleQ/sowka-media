@@ -1237,6 +1237,50 @@
       },
       "stagedAt": "2026-12-23T08:45:46.723Z",
       "story": "wyalienowany"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "ekwilibrystyka",
+        "lakoniczny",
+        "polaryzacja"
+      ],
+      "n": 11,
+      "questionSeed": null,
+      "files": [
+        "2026-12-28/01.jpg",
+        "2026-12-28/02.jpg",
+        "2026-12-28/03.jpg",
+        "2026-12-28/04.jpg",
+        "2026-12-28/05.jpg",
+        "2026-12-28/06.jpg",
+        "2026-12-28/07.jpg",
+        "2026-12-28/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Ekwilibrystyka, lakoniczny, polaryzacja. Spróbuj zgadnąć znaczenia, zanim przesuniesz dalej. 📚\n\nPrzesuń i sprawdź, czy trafnie zgadujesz znaczenia. Zapisz post, jeśli chcesz wrócić do tych słów później.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa"
+        },
+        "tiktok": {
+          "text": "Ekwilibrystyka, lakoniczny, polaryzacja. Spróbuj zgadnąć, zanim przesuniesz dalej. 📚\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka",
+          "title": "Ekwilibrystyka, lakoniczny, polaryzacja. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: ekwilibrystyka",
+        "Słowo ekwilibrystyka, prościej: popisy zręczności",
+        "Słowo: lakoniczny",
+        "Słowo lakoniczny, prościej: zwięzły",
+        "Słowo: polaryzacja",
+        "Słowo polaryzacja, prościej: podział na dwa obozy",
+        "Więcej słów czeka w Sówce. Pobierz w Google Play."
+      ],
+      "music": null,
+      "stagedAt": "2026-12-25T08:41:06.457Z",
+      "story": "niefrasobliwy"
     }
   ],
   "rejected": [
