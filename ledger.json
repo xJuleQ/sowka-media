@@ -1319,6 +1319,50 @@
       },
       "stagedAt": "2026-12-26T08:43:50.861Z",
       "story": "zweryfikować"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "carousel",
+      "collection": "anglicyzm",
+      "words": [
+        "przyjęcie",
+        "premia",
+        "odwołać"
+      ],
+      "n": 4,
+      "questionSeed": null,
+      "files": [
+        "2026-12-31/01.jpg",
+        "2026-12-31/02.jpg",
+        "2026-12-31/03.jpg",
+        "2026-12-31/04.jpg",
+        "2026-12-31/05.jpg",
+        "2026-12-31/06.jpg",
+        "2026-12-31/07.jpg",
+        "2026-12-31/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Trzy angielskie słowa na dziś: party, bonus, cancel / scancelować. Znasz polskie odpowiedniki? 📚\n\nKażde słowo ma osobny slajd z polskim odpowiednikiem, znaczeniem i przykładem. Zapisz post, żeby do niego wrócić.\n\nZamiast „party” możesz powiedzieć: przyjęcie.\nZamiast „bonus” możesz powiedzieć: premia.\nZamiast „cancel / scancelować” możesz powiedzieć: odwołać.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #anglicyzmy #slownictwo #polskislowa"
+        },
+        "tiktok": {
+          "text": "Trzy angielskie słowa: party, bonus, cancel / scancelować. Znasz polskie odpowiedniki? 📚 Przesuń, żeby sprawdzić.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #anglicyzmy #nauka",
+          "title": "Party, bonus, cancel / scancelować. Jak to po polsku?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie wie, jak powiedzieć to po polsku. A Ty?",
+        "Jak powiedzieć po polsku: party?",
+        "Słowo przyjęcie, zamiast: party",
+        "Jak powiedzieć po polsku: bonus?",
+        "Słowo premia, zamiast: bonus",
+        "Jak powiedzieć po polsku: cancel / scancelować?",
+        "Słowo odwołać, zamiast: cancel / scancelować",
+        "Więcej słów czeka w Sówce. Pobierz w Google Play."
+      ],
+      "music": null,
+      "stagedAt": "2026-12-27T08:40:48.114Z",
+      "story": "subtelny"
     }
   ],
   "rejected": [
