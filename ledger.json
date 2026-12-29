@@ -1401,6 +1401,50 @@
       },
       "stagedAt": "2026-12-28T08:45:09.497Z",
       "story": "uwiarygodnić"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "deliberować",
+        "dantejski",
+        "nieodzowny"
+      ],
+      "n": 12,
+      "questionSeed": null,
+      "files": [
+        "2027-01-02/01.jpg",
+        "2027-01-02/02.jpg",
+        "2027-01-02/03.jpg",
+        "2027-01-02/04.jpg",
+        "2027-01-02/05.jpg",
+        "2027-01-02/06.jpg",
+        "2027-01-02/07.jpg",
+        "2027-01-02/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Deliberować, dantejski, nieodzowny. Które z tych słów znasz? 📚\n\nPrzesuń karuzelę i zanim zobaczysz znaczenie, spróbuj zgadnąć. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci trafnego słowa.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa"
+        },
+        "tiktok": {
+          "text": "Deliberować, dantejski, nieodzowny. Które znasz? 📚 Przesuń i sprawdź znaczenie.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka",
+          "title": "Deliberować, dantejski, nieodzowny. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: deliberować",
+        "Słowo deliberować, prościej: rozważać",
+        "Słowo: dantejski",
+        "Słowo dantejski, prościej: przerażający",
+        "Słowo: nieodzowny",
+        "Słowo nieodzowny, prościej: konieczny",
+        "Więcej słów czeka w Sówce. Pobierz w Google Play."
+      ],
+      "music": null,
+      "stagedAt": "2026-12-29T08:41:19.826Z",
+      "story": "gargantuiczny"
     }
   ],
   "rejected": [
