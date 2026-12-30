@@ -1445,6 +1445,44 @@
       "music": null,
       "stagedAt": "2026-12-29T08:41:19.826Z",
       "story": "gargantuiczny"
+    },
+    {
+      "date": "2027-01-03",
+      "type": "video",
+      "collection": "wyrafinowane",
+      "words": [
+        "sybaryta",
+        "retoryka",
+        "labilność"
+      ],
+      "n": 12,
+      "questionSeed": 262189,
+      "files": [
+        "2027-01-03/quiz.mp4"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Sybaryta, retoryka, a co oznacza labilność? 🤔\n\nTrzy słowa, po 3 sekundy na odpowiedź. Podziel się wynikiem w komentarzach. ✅\n\n📲 Pobierz Sówkę w Google Play (link w bio) i poszerzaj swoje słownictwo.\n\n#sowka #quizjezykowy #jezykpolski #slowka #nauka"
+        },
+        "tiktok": {
+          "text": "Trzy słowa, 3 sekundy na każde. Ile znasz? 🤔 Podziel się wynikiem w komentarzach.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #quizjezykowy #jezykpolski #nauka"
+        },
+        "youtube": {
+          "title": "Znasz te słowa? Quiz po polsku #shorts #jezykpolski #quizjezykowy",
+          "text": "Trzy słowa, po 3 sekundy na odpowiedź. Podziel się wynikiem w komentarzach. ✅\n\nW quizie: sybaryta, retoryka, labilność.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #quizjezykowy #jezykpolski #nauka"
+        }
+      },
+      "alts": null,
+      "music": {
+        "bpm": 77,
+        "key": "A",
+        "progression": "Fmaj9 Em7 Dm9 Cmaj7",
+        "voice": "pad",
+        "melody": false,
+        "seed": 1465344526
+      },
+      "stagedAt": "2026-12-30T08:45:04.381Z",
+      "story": "falsyfikacja"
     }
   ],
   "rejected": [
