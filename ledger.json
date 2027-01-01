@@ -1483,6 +1483,50 @@
       },
       "stagedAt": "2026-12-30T08:45:04.381Z",
       "story": "falsyfikacja"
+    },
+    {
+      "date": "2027-01-04",
+      "type": "carousel",
+      "collection": "wyrafinowane",
+      "words": [
+        "bynajmniej",
+        "powściągliwy",
+        "przygnębienie"
+      ],
+      "n": 13,
+      "questionSeed": null,
+      "files": [
+        "2027-01-04/01.jpg",
+        "2027-01-04/02.jpg",
+        "2027-01-04/03.jpg",
+        "2027-01-04/04.jpg",
+        "2027-01-04/05.jpg",
+        "2027-01-04/06.jpg",
+        "2027-01-04/07.jpg",
+        "2027-01-04/08.jpg"
+      ],
+      "captions": {
+        "instagram": {
+          "text": "Trzy słowa na dziś: bynajmniej, powściągliwy, przygnębienie. Które z nich znasz? 📚\n\nKażde słowo ma osobny slajd ze znaczeniem i przykładem. Zapisz post, żeby wrócić do niego, gdy zabraknie Ci trafnego słowa.\n\n📲 Pobierz Sówkę w Google Play (link w bio).\n\n#sowka #jezykpolski #slowka #slownictwo #polskislowa"
+        },
+        "tiktok": {
+          "text": "Trzy słowa: bynajmniej, powściągliwy, przygnębienie. Które z nich znasz? 📚 Przesuń, żeby sprawdzić.\n\n📲 Pobierz Sówkę w sklepie Play.\n\n#sowka #jezykpolski #slownictwo #nauka",
+          "title": "Bynajmniej, powściągliwy, przygnębienie. Które znasz?"
+        }
+      },
+      "alts": [
+        "Okładka karuzeli Sówki: wiele osób nie zna tych słów, a Ty?",
+        "Słowo: bynajmniej",
+        "Słowo bynajmniej, prościej: wcale",
+        "Słowo: powściągliwy",
+        "Słowo powściągliwy, prościej: opanowany",
+        "Słowo: przygnębienie",
+        "Słowo przygnębienie, prościej: przybicie",
+        "Więcej słów czeka w Sówce. Pobierz w Google Play."
+      ],
+      "music": null,
+      "stagedAt": "2027-01-01T08:40:59.142Z",
+      "story": "nihilizm"
     }
   ],
   "rejected": [
